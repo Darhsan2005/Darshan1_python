@@ -20,5 +20,5 @@
 # print(text[4])
 # print(text[-2])
 # print(text[3])
-text=input("enter the user name:")
-print(text[0])
+# text=input("enter the user name:")
+# print(text[0])
