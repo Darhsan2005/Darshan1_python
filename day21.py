@@ -16,7 +16,21 @@
 # yours={"sita","kiran","neha"}
 # print(sorted(mine&yours))
 
-text="to be or not to be"
-words=set(text.split())
-print(len(words))
-print(sorted(words))
+# text="to be or not to be"
+# words=set(text.split())
+# print(len(words))
+# print(sorted(words))
+
+# python basic practice questions
+
+# name=input("Enter your name:") 
+# age=input("Enter your age:")
+# print(f"Hello {name}, you are {age} years old.") 
+
+# num=int(input("Enter a number:"))
+# if num>0:
+#     print("The number is positive.")
+# elif num<0:
+#     print("The number is negative.")
+# else:
+#     print("The number is zero.")
